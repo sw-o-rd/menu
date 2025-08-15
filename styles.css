@@ -1,0 +1,199 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+div{
+border-radius: 10px;
+margin-top: 10px;
+margin-bottom: 10px;
+}
+
+.titulo-o{
+font-family: "Young Serif", serif;
+color: rgba(133, 70, 50, 1);
+font-weight: 500;
+}
+
+.titulo-b{
+    font-family: "Outfit", sans-serif;
+}
+
+p,li{
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+    font-weight: 400;
+}
+
+::marker{
+    color: rgba(133, 70, 50, 1);
+}
+
+.recipe{
+    width: 600px;
+    max-height: auto;
+    display: flex;
+    flex-direction: column;
+    
+    background-color: white;
+    padding: 30px;
+    justify-content:center;
+}
+
+.recipe-picture{
+width: 100%;
+height: 300px;
+background-color: white;
+background: url(mangu_punta-cana_888.jpg);
+background-position: bottom;
+background-size: contain;
+background-repeat: no-repeat;
+}
+
+.recipe-name{
+
+}
+
+.recipe-description{
+    
+}
+
+.preparation-time{
+    background-color: hsl(330, 100%, 98%);
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+}
+
+.preparation-time_title{
+padding: 5px;
+margin-bottom: 5px;
+color: hsl(332, 51%, 32%);
+font-family: "Outfit", sans-serif;
+font-weight: 600;
+}
+
+.preparation-time_list{
+padding-left: 30px;
+}
+
+.preparation-time_item{
+    margin-bottom: 10px;
+    list-style-position: outside;
+    padding-left: 20px;
+    font-weight: 600;
+}
+
+
+.item-data{
+    display: inline;
+    font-weight: 200;
+}
+
+.ingredients{
+border-bottom: 1px solid rgba(0, 0, 0, 0.185);
+}
+
+.ingredients_title{
+    margin-bottom: 20px;
+    
+}
+
+.ingredients_list{
+margin-left: 20px;
+}
+
+.ingredients_items{
+list-style-position: outside;
+margin-bottom: 10px;
+padding-left: 10px;
+}
+
+.intructions{
+border-bottom: 1px solid rgba(0, 0, 0, 0.185);
+}
+
+.intructions_title{
+ margin-bottom: 20px;
+}
+
+.intructions_list{
+margin-left: 20px;
+}
+
+.instructions_items{
+list-style-position: outside;
+margin-bottom: 10px;
+padding-left: 10px;
+}
+
+.nutrition{
+
+}
+
+.nutrition_title{
+    margin-bottom: 20px;
+}
+
+.nutrition_text{
+  margin-bottom: 20px;
+}
+
+.nutrition_list{
+
+}
+
+.nutritio_item{
+list-style: none;
+display: flex;
+border-bottom: 1px solid rgba(0, 0, 0, 0.185);
+padding: 10px;
+}
+
+.nutrition_name{
+padding-left: 20px;
+width: 20px;
+flex-grow: 0.5;
+}
+
+.nutrition_data{
+color: rgba(133, 70, 50, 1);
+font-weight: 500;
+}
+
+p{
+    font-size: 16px;
+}
+
+@media screen and (max-width:500px) {
+    body{
+    margin-top: 0;
+    margin-bottom: 0;
+    }
+
+    .recipe{
+        padding: 0;
+        z-index: 0;
+        margin: 0;
+    }
+
+    .recipe-picture{
+        background-size: cover;
+        border-radius: 0;
+        margin: 0;
+    }
+
+    .pad{
+        padding: 15px;
+    }
+
+}
